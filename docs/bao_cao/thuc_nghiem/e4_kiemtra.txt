@@ -1,0 +1,63 @@
+--- (2) dasymetric fn_dancu_chua_pv bán kính 1 m (gần như toàn bộ chưa PV) – tổng so với dân phường
+ tong_dasy | dan_phuong |  pct   | min_ty | max_ty 
+-----------+------------+--------+--------+--------
+   8067203 |    7942036 | 101.58 |  0.693 |  2.068
+
+--- (3) gán phường: trạm / KDC / công trình / đoạn đường thiếu maphuong
+ tram | kdc | ct | doan 
+------+-----+----+------
+    0 |   0 |  0 |    0
+
+--- (4) số quyền theo nhóm người dùng
+    tennhom    | so_quyen | so_chuc_nang 
+---------------+----------+--------------
+ Người quản lý |       18 |           18
+ Khách hàng    |        6 |            6
+ Quản trị viên |       13 |           11
+
+--- (5) tuyến: số trạm trên tuyến, hình tuyến có/không
+psql:e4.sql:18: ERROR:  function round(double precision, integer) does not exist
+LINE 1: ...t(tt.matram) so_tram, t.geom IS NOT NULL co_hinh, round(ST_L...
+                                                             ^
+HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+--- (5) tuyến: số trạm trên tuyến, hình tuyến có/không
+ matuyen |       tentuyen        | so_tram | co_hinh |  km  
+---------+-----------------------+---------+---------+------
+ M01     | Giáp Bát - Nhổn       |      27 | t       | 15.8
+ M02     | Hà Đông - Nguyễn Trãi |      11 | t       |  5.2
+ M03     | Mỹ Đình - Long Biên   |      20 | t       | 10.2
+ M04     | Long Biên - Gia Lâm   |      17 | t       | 12.3
+ M05     | Giáp Bát - Ngọc Hồi   |      14 | t       |  5.6
+ M06     | Long Biên - Đông Anh  |      13 | t       | 16.2
+
+--- (6) hiện trạng phục vụ toàn TP r = 300/500/800
+psql:e4.sql:21: ERROR:  function round(double precision, integer) does not exist
+LINE 1: ... dan_kdc, round(sum(danso * tyle_phucvu)) dan_pv, round(100 ...
+                                                             ^
+HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+--- (6) hiện trạng phục vụ toàn TP r = 300/500/800
+  r  | dan_kdc | dan_pv  | pct  
+-----+---------+---------+------
+ 300 | 2284098 |  430617 | 18.9
+ 500 | 2284098 |  812369 | 35.6
+ 800 | 2284098 | 1227869 | 53.8
+
+--- (7) phường/xã chưa có trạm
+ count |                                                        string_agg                                                        
+-------+--------------------------------------------------------------------------------------------------------------------------
+     9 | Phường Lĩnh Nam; Phường Vĩnh Hưng; Xã Ba Vì; Xã Hồng Sơn; Xã Kim Anh; Xã Minh Châu; Xã Thư Lâm; Xã Trung Giã; Xã Ứng Hòa
+
+--- (8) 10 phường có dân KDC > dân phường: chi tiết
+     tenphuong     | danso | dan_kdc | so_kdc |  km2  | km2_kdc 
+-------------------+-------+---------+--------+-------+---------
+ Phường Xuân Đỉnh  | 48658 |  113031 |     17 |   5.5 |    3.76
+ Phường Việt Hưng  | 51787 |  104378 |     14 |  41.4 |    5.21
+ Phường Dương Nội  | 56091 |   68981 |      5 |   7.9 |    2.33
+ Xã Bình Minh      | 83354 |   93756 |      5 |  36.7 |    4.39
+ Xã Bát Tràng      | 48987 |   58985 |     11 |  20.7 |    5.06
+ Phường Hoàng Liệt |  5582 |   15557 |      6 |   4.0 |    1.71
+ Phường Tây Mỗ     | 46894 |   49206 |      4 |   5.6 |    2.14
+ Phường Phú Diễn   | 74603 |   76772 |     38 |   6.3 |    2.84
+ Xã Vĩnh Thanh     | 19291 |   20759 |      4 |  37.4 |    1.48
+ Xã Thuận An       | 22625 |   22626 |     26 | 315.8 |    2.68
+

@@ -1,0 +1,27 @@
+Phường: tổng 126 | có ứng viên 109 | không có ứng viên (đã được phục vụ ≥ 80 % hoặc không có đường đặt được) 17
+G: Σ dân phủ = 954,279 | Σ trạm = 366 | Σ CT chưa PV phủ = 677 | chồng lấn (Σ riêng / hợp − 1) = 13.7%
+I: Σ dân phủ = 883,218 | Σ trạm = 421 | Σ CT chưa PV phủ = 651 | chồng lấn (Σ riêng / hợp − 1) = 35.9%
+R (trung vị 30 hạt từng phường): Σ dân phủ = 676,455 | Σ trạm = 415 | Σ CT = 576
+G − I (dân phủ): G hơn 36 | bằng 69 | kém 4 phường; hiệu trung vị [Q1–Q3] = 0 [0–233]; Wilcoxon n=59 W+=1546 z=4.99 p=6.2e-07
+   số trạm G − I: ít hơn ở 39 phường, bằng 70, nhiều hơn 0; Σ trạm G 366 vs I 421
+   G kém I ở: Xã Thuận An hiệu -1,641 dân, trạm G 5 / I 5
+   G kém I ở: Phường Tây Hồ hiệu -1,304 dân, trạm G 4 / I 4
+   G kém I ở: Xã Vân Đình hiệu -1,276 dân, trạm G 5 / I 5
+   G kém I ở: Phường Thanh Xuân hiệu -18 dân, trạm G 1 / I 3
+G − R (dân phủ): G hơn 56 | bằng 51 | kém 2 phường; hiệu trung vị [Q1–Q3] = 11 [0–2,271]; Wilcoxon n=66 W+=2169 z=6.79 p=1.1e-11
+dân phủ / trạm G: trung vị 1,160 [72–3,440]
+dân phủ / trạm I: trung vị 988 [29–2,911]
+dân phủ / trạm R: trung vị 786 [0–2,066]
+thời gian fn_ungvien / phường (ms, gồm cả phường có ứng viên): trung vị 155 [120–207], max 660
+
+TOÀN TP k=10: ứng viên 2376
+  G: 10 trạm, dân 131,451, CT 194, chồng lấn 3.0%, 14.8 s
+  I: 10 trạm, dân 107,752, CT 182, chồng lấn 29.6%
+  R: 10 trạm, dân trung vị 15,626 [11,712–22,606], CT 10 [6–12]
+  G/I = 1.22 ; G/R(trung vị) = 8.41
+
+TOÀN TP k=20: ứng viên 2376
+  G: 20 trạm, dân 222,108, CT 258, chồng lấn 5.5%, 21.1 s
+  I: 20 trạm, dân 152,934, CT 195, chồng lấn 69.9%
+  R: 20 trạm, dân trung vị 40,685 [37,507–56,209], CT 20 [16–29]
+  G/I = 1.45 ; G/R(trung vị) = 5.46

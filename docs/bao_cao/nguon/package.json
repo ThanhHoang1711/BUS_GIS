@@ -1,0 +1,7 @@
+{
+  "name": "bao-cao-nckh-xebus",
+  "private": true,
+  "description": "Dựng báo cáo NCKH (.docx) từ nội dung + số liệu thực nghiệm",
+  "scripts": { "build": "node build.js" },
+  "dependencies": { "docx": "9.5.1" }
+}

@@ -1,0 +1,1 @@
+\copy (SELECT x.maphuong AS ma_vung, u.id, u.nguon, u.kinhdo, u.vido, u.dan, u.so_ct, u.kc_tram, u.c_dan, u.c_ct, u.c_tram, u.c_gt, u.c_tc FROM xebus.phuongxa x CROSS JOIN LATERAL xebus.fn_chon_vitri(x.geom, 500, 50) u ORDER BY x.maphuong, u.id) TO 'e2_uv.csv' WITH (FORMAT csv, HEADER)
