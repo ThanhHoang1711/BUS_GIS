@@ -1,0 +1,14 @@
+Số phường có ≥ 10 ứng viên: 125; ứng viên / phường trung vị 240 [136–363], tổng 35536
+Hạng 1 giống nhau ở cả 4 bộ trọng số mẫu: 76/125 phường
+
+Cặp bộ trọng số | Kendall τ-b trung vị [Q1–Q3] | tỷ lệ đề xuất top-5 trùng (≤ 200 m) trung vị [Q1–Q3]
+Cân bằng ~ Ưu tiên dân cư | 0.92 [0.89–0.95] | 100% [80%–100%]
+Cân bằng ~ Ưu tiên công trình | 0.84 [0.74–0.91] | 80% [60%–100%]
+Cân bằng ~ Lấp khoảng trống | 0.91 [0.85–0.95] | 100% [80%–100%]
+Cân bằng ~ B2 chỉ dân cư | 0.68 [0.59–0.79] | 80% [40%–80%]
+Ưu tiên dân cư ~ Ưu tiên công trình | 0.75 [0.64–0.86] | 60% [40%–80%]
+Ưu tiên dân cư ~ Lấp khoảng trống | 0.92 [0.89–0.96] | 100% [80%–100%]
+Ưu tiên dân cư ~ B2 chỉ dân cư | 0.77 [0.66–0.86] | 80% [60%–100%]
+Ưu tiên công trình ~ Lấp khoảng trống | 0.74 [0.62–0.88] | 80% [60%–80%]
+Ưu tiên công trình ~ B2 chỉ dân cư | 0.51 [0.40–0.65] | 40% [20%–60%]
+Lấp khoảng trống ~ B2 chỉ dân cư | 0.71 [0.60–0.81] | 80% [60%–80%]

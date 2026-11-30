@@ -1,0 +1,181 @@
+﻿1
+00:00:01,000 --> 00:00:05,800
+Cơ sở dữ liệu của hệ thống có 1.258 trạm xe buýt
+trên 126 phường, xã của Hà Nội.
+
+2
+00:00:06,200 --> 00:00:11,000
+Người dân khu vực nào còn thiếu trạm,
+và nên đặt trạm mới ở đâu?
+
+3
+00:00:11,400 --> 00:00:19,600
+Hệ thống GIS quản lý trạm xe buýt Hà Nội:
+quản lý, phân tích và đề xuất trên cùng một bản đồ.
+
+4
+00:00:20,400 --> 00:00:25,400
+Màn hình Tổng quan cho biết hiện trạng
+mạng trạm ngay khi mở phần mềm.
+
+5
+00:00:25,800 --> 00:00:31,600
+9 phường, xã chưa có trạm; 35,6% dân khu dân cư
+có trạm trong 500 m (dân số ước tính).
+
+6
+00:00:32,000 --> 00:00:37,000
+Thanh bên trái gom chức năng
+theo hai nhóm: Quản lý và Phân tích.
+
+7
+00:00:37,400 --> 00:00:44,600
+Trung tâm là bản đồ GIS: trạm, tuyến, đường
+và ranh giới phường, xã hiển thị cùng nhau.
+
+8
+00:00:45,400 --> 00:00:51,200
+Trạm được tra cứu theo tên, loại,
+tuyến hoặc phường, xã, gõ không dấu cũng được.
+
+9
+00:00:51,600 --> 00:00:57,000
+Kết quả tô sáng trên bản đồ
+và liệt kê ở bảng phía dưới.
+
+10
+00:00:57,400 --> 00:01:03,600
+Tra cứu không gian: chọn một điểm
+để tìm các trạm trong bán kính 500 m.
+
+11
+00:01:04,000 --> 00:01:10,000
+Hoặc vẽ một vùng bất kỳ
+để lấy các trạm nằm bên trong.
+
+12
+00:01:10,400 --> 00:01:18,000
+Mỗi trạm có thẻ thông tin: loại trạm, đoạn đường,
+phường, xã và các tuyến đi qua.
+
+13
+00:01:18,400 --> 00:01:24,600
+Từ thẻ trạm có thể chuyển sang
+xem ngay tuyến đi qua trạm đó.
+
+14
+00:01:25,400 --> 00:01:31,000
+Sáu tuyến mẫu minh hoạ việc quản lý
+lộ trình trên mạng đường.
+
+15
+00:01:31,400 --> 00:01:38,000
+Chọn một tuyến, bản đồ hiện lộ trình
+và đánh số các trạm theo thứ tự.
+
+16
+00:01:38,400 --> 00:01:45,000
+Tuyến M01 Giáp Bát – Nhổn: 27 trạm, dài 15,75 km.
+
+17
+00:01:45,400 --> 00:01:52,000
+Chọn một trạm trong danh sách,
+bản đồ phóng tới đúng vị trí đó.
+
+18
+00:01:52,400 --> 00:01:59,000
+Chọn một điểm trên bản đồ
+để tìm các tuyến đi gần điểm đó.
+
+19
+00:01:59,400 --> 00:02:04,600
+Một trạm có thể thuộc nhiều tuyến,
+thể hiện ngay trên thẻ thông tin.
+
+20
+00:02:05,400 --> 00:02:11,000
+Tìm nhanh trạm, tuyến, phường, xã
+theo tên hoặc mã, không cần gõ dấu.
+
+21
+00:02:11,400 --> 00:02:18,000
+Đo khoảng cách trực tiếp trên bản đồ.
+
+22
+00:02:18,400 --> 00:02:25,000
+Đo diện tích một khu vực, kết quả tính theo ha.
+
+23
+00:02:25,400 --> 00:02:32,400
+Bật thêm lớp khu dân cư và 2.480 công trình
+để xem bối cảnh quanh mỗi trạm.
+
+24
+00:02:32,800 --> 00:02:39,600
+Các lớp bật, tắt độc lập
+và có chú giải theo từng loại đối tượng.
+
+25
+00:02:40,400 --> 00:02:46,400
+Phân tích khu vực thiếu trạm,
+ví dụ tại Phường Từ Liêm.
+
+26
+00:02:46,800 --> 00:02:53,400
+15 khu dân cư thiếu trạm, khoảng 53.453 người
+chưa có trạm trong 500 m (ước tính).
+
+27
+00:02:53,800 --> 00:03:00,000
+Hệ thống tìm vị trí ứng viên, ưu tiên nơi
+phủ thêm nhiều dân chưa được phục vụ.
+
+28
+00:03:00,400 --> 00:03:07,000
+Đứng đầu là Khu đô thị Mỹ Đình 2: phục vụ thêm
+22.566 dân (ước tính) và 13 công trình.
+
+29
+00:03:07,400 --> 00:03:13,800
+Công cụ đa tiêu chí xét năm yếu tố: dân cư,
+công trình, xa trạm, giao thông, tiếp cận.
+
+30
+00:03:14,200 --> 00:03:19,400
+Kéo trọng số, thứ hạng cập nhật ngay
+trên bảng và bản đồ.
+
+31
+00:03:19,800 --> 00:03:24,600
+Biểu đồ radar cho thấy
+điểm mạnh, yếu của từng vị trí.
+
+32
+00:03:25,400 --> 00:03:32,000
+Thống kê phạm vi phục vụ tô màu từng phường, xã
+theo tỷ lệ dân có trạm gần.
+
+33
+00:03:32,400 --> 00:03:39,000
+Màu đỏ là nơi dưới 25% dân
+khu dân cư có trạm trong 500 m.
+
+34
+00:03:39,400 --> 00:03:44,600
+Biểu đồ và bảng số liệu
+nằm ngay dưới bản đồ.
+
+35
+00:03:45,000 --> 00:03:49,400
+Kết quả có thể xuất ra báo cáo Excel.
+
+36
+00:03:50,000 --> 00:03:54,200
+Ứng dụng GIS trong quản lý
+và khai thác hệ thống vận tải xe buýt.
+
+37
+00:03:54,600 --> 00:03:58,600
+Trạm từ OpenStreetMap; tuyến mẫu;
+dân số khu dân cư là ước tính.
+
