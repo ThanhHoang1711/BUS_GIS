@@ -1,7 +1,7 @@
 module.exports = (K, H) => {
 K.chuong = 'MĐ';
 K.h1('Mở đầu');
-K.p('Đề tài xây dựng một hệ thống GIS quản lý trạm, tuyến xe buýt của Hà Nội và nghiên cứu cách chọn vị trí trạm mới theo phần dân cư, công trình **chưa** được trạm hiện có phục vụ, để người quản lý biết nên đặt *k* trạm mới ở đâu thì phủ thêm được nhiều người nhất.');
+K.p('Đề tài xây dựng một hệ thống thông tin địa lý (GIS) quản lý trạm, tuyến xe buýt của Hà Nội và nghiên cứu cách chọn vị trí trạm mới theo phần dân cư, công trình **chưa** được trạm hiện có phục vụ, để người quản lý biết nên đặt *k* trạm mới ở đâu thì phủ thêm được nhiều người nhất.');
 
 K.h2('1. Tính cấp thiết của đề tài');
 K.p('Xe buýt là phương tiện vận tải công cộng chủ lực của Hà Nội, và một tuyến xe buýt chỉ phục vụ được những người đi bộ tới được trạm của nó. Vì vậy, chất lượng phục vụ của mạng xe buýt phụ thuộc không chỉ vào số tuyến mà còn vào việc trạm được đặt ở đâu so với nơi người dân sống và nơi họ cần đến. Khi thành phố mở rộng các khu đô thị mới và sắp xếp lại đơn vị hành chính, câu hỏi "khu nào còn thiếu trạm và nên đặt trạm mới ở đâu" phải được trả lời lại trên dữ liệu mới, thay vì dựa vào kinh nghiệm hay khảo sát thủ công từng khu.');
@@ -10,8 +10,8 @@ K.p('Hiện trạng ở Hà Nội cho thấy rõ nhu cầu đó. Thứ nhất, v
 K.p('Vì vậy, cần có một hệ thống vừa quản lý dữ liệu trạm, tuyến theo đúng phân quyền nghiệp vụ, vừa phân tích được phần dân cư chưa được phục vụ và đề xuất vị trí trạm mới theo độ phủ, với kết quả được kiểm chứng trên dữ liệu thật. Đó là nội dung của đề tài.');
 
 K.h2('2. Tổng quan tình hình nghiên cứu');
-K.p('Chương 1 trình bày chi tiết; dưới đây là ba điểm chính. Trên thế giới, bài toán chọn vị trí theo độ phủ đã được phát biểu từ những năm 1970 dưới dạng phủ tập hợp {c:toregas} và phủ cực đại {c:church}, với lời giải gần đúng bằng thuật toán tham lam có bảo đảm lý thuyết {c:nemhauser}; các mô hình phủ được dùng để đánh giá khả năng tiếp cận giao thông công cộng {c:murray1998, murray2001}, trong khi phân tích đa tiêu chí {c:malczewski} và bản đồ dân số dasymetric {c:mennis} cung cấp các đầu vào cho bài toán.');
-K.p('Trong nước, phần tổng quan chưa hoàn tất `[CẦN BỔ SUNG: tóm 1–2 câu sau khi có mục 1.2.2]`.');
+K.p('Chương 1 trình bày chi tiết; dưới đây là ba điểm chính. Trên thế giới, bài toán chọn vị trí theo độ phủ đã được phát biểu từ những năm 1970 dưới dạng phủ tập hợp {c:toregas} và phủ cực đại {c:church}, với lời giải gần đúng bằng thuật toán tham lam có bảo đảm lý thuyết {c:nemhauser}; các mô hình phủ được dùng để đánh giá khả năng tiếp cận giao thông công cộng {c:murray1998}, trong khi phân tích đa tiêu chí {c:malczewski} và bản đồ dân số dasymetric {c:mennis} cung cấp các đầu vào cho bài toán.');
+K.p('Trong nước, các công trình đã khảo sát tập trung vào CSDL quản lý và tra cứu tuyến xe buýt {c:doNu}, đánh giá khả năng tiếp cận của mạng hiện có ở Hà Nội và TP. Hồ Chí Minh {c:buczek, lePL, vuTuan}, và chọn vị trí trạm bằng chồng lớp đa tiêu chí cho một tuyến xe buýt nhanh {c:phanVu}. Chưa thấy công trình nào gắn đánh giá phục vụ với việc chọn một tập trạm mới trong cùng một hệ thống quản lý, trên ranh giới phường/xã của Hà Nội sau năm 2025.');
 K.p('Từ đó có thể chỉ ra bốn khoảng trống (mục 1.3): thiếu hệ thống tích hợp quản lý và phân tích phục vụ trên dữ liệu Hà Nội sau năm 2025; thiếu dân số ở cấp khu dân cư; chấm điểm ứng viên độc lập gây chồng lấn; và thiếu công cụ đa tiêu chí tương tác có kiểm tra độ ổn định. Đề tài nhận cả bốn, trong đó khoảng trống 2 chỉ được đáp ứng một phần, còn tối ưu mạng tuyến và dữ liệu nhu cầu đi lại thật nằm ngoài phạm vi vì cần dữ liệu mà nhóm chưa có. Nhận định này chỉ dựa trên các công trình đã khảo sát, không phải khẳng định về mọi công trình hiện có.');
 
 K.h2('3. Mục tiêu nghiên cứu');
@@ -27,7 +27,7 @@ K.ds([
   '**Đối tượng nghiên cứu:** mạng trạm xe buýt, khu dân cư, công trình thu hút chuyến đi và các phương pháp đánh giá phục vụ, chọn vị trí trạm.',
   '**Phạm vi nghiên cứu:** toàn thành phố Hà Nội theo 126 đơn vị cấp xã sau sắp xếp năm 2025; vùng phục vụ theo khoảng cách đường chim bay (mục 1.1.2); phân quyền ở mức ứng dụng.',
   '**Ngoài phạm vi:** tối ưu lộ trình tuyến, lịch chạy, dữ liệu nhu cầu đi lại (điểm đi – điểm đến, thẻ vé), vị trí xe theo thời gian thực. Các hướng này chỉ được nêu ở phần kiến nghị.',
-  '**Khu vực và dữ liệu thực nghiệm:** 1 258 trạm, 1 782 đoạn đường, 859 khu dân cư, 2 480 công trình từ OpenStreetMap và shapefile; dân số phường thật, dân số khu dân cư ước tính; 6 tuyến mẫu do hệ thống sinh (mục 3.1).',
+  '**Khu vực và dữ liệu thực nghiệm:** 1 258 trạm, 1 782 đoạn đường, 859 khu dân cư, 2 480 công trình từ OpenStreetMap; dân số phường theo dữ liệu OSM, dân số khu dân cư ước tính; 6 tuyến mẫu do hệ thống sinh (mục 3.1).',
 ]);
 
 K.h2('5. Nội dung nghiên cứu');
@@ -52,7 +52,7 @@ K.bang('b_rq', 'Câu hỏi nghiên cứu và giả thuyết', [{ t: 'Câu hỏi'
 
 K.h2('7. Phương pháp nghiên cứu');
 K.p('Về nghiên cứu tài liệu, đề tài tổng hợp lý thuyết chọn vị trí theo độ phủ, phân tích đa tiêu chí trên GIS, bản đồ dân số dasymetric và mô hình phân quyền dựa trên vai trò, rồi đối chiếu với thiết kế hệ thống ở giai đoạn trước của nhóm.');
-K.p('Về thiết kế và kiểm tra tính đúng, hệ thống được phân tích, thiết kế theo hướng cấu trúc (BFD, DFD, ERD, mô hình quan hệ), cài đặt trên PostgreSQL/PostGIS/pgRouting và C# WinForms; tính đúng được kiểm bằng máy: đếm dòng dữ liệu gốc trước và sau, đối chiếu tổng dân sau phân bổ với dân phường, thử các hàm ghi dữ liệu trong giao dịch rồi huỷ.');
+K.p('Về thiết kế và kiểm tra tính đúng, hệ thống được phân tích, thiết kế theo hướng cấu trúc (sơ đồ phân rã chức năng BFD, sơ đồ luồng dữ liệu DFD, mô hình thực thể liên kết ERD và mô hình quan hệ), cài đặt trên PostgreSQL/PostGIS/pgRouting và C# WinForms; tính đúng được kiểm bằng máy: đếm dòng dữ liệu gốc trước và sau, đối chiếu tổng dân sau phân bổ với dân phường, thử các hàm ghi dữ liệu trong giao dịch rồi huỷ.');
 K.p('Về thực nghiệm có đối chứng, phương án đề xuất được so với hai đối chứng (chấm điểm độc lập, chọn ngẫu nhiên) trên toàn bộ 126 phường/xã và trên toàn thành phố; đối chứng ngẫu nhiên lặp 30 hạt giống; kết quả báo cáo bằng trung vị [Q1–Q3], hiệu ghép cặp kiểm bằng kiểm định Wilcoxon; thời gian đo 10 lượt sau một lượt làm nóng. Kết quả âm được giữ lại và công bố.');
 
 K.h2('8. Đóng góp của đề tài');

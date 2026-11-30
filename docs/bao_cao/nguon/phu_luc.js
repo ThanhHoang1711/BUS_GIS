@@ -67,5 +67,7 @@ K.ds([
 ], { so: true });
 
 K.h2('Phụ lục F. Nguồn đã tham khảo nhưng chưa trích dẫn chính thức');
-K.p('`[CẦN BỔ SUNG: các nguồn chỉ đọc được tóm tắt hoặc thiếu thông tin xuất bản, mỗi mục ghi rõ còn thiếu gì. Hiện chưa có mục nào.]`', { khongThut: true });
+K.p('Các nguồn dưới đây đã được tìm thấy và có liên quan tới đề tài, nhưng nhóm chưa đọc được nội dung hoặc chưa đủ thông tin xuất bản, nên không được trích trong văn. Mỗi mục ghi rõ còn thiếu gì.');
+K.p('Murray, A. T. (2001). Strategic analysis of public transport coverage. *Socio-Economic Planning Sciences, 35*(3), 175–188. https://doi.org/10.1016/S0038-0121(01)00004-0 (thông tin xuất bản đã kiểm qua Crossref; chưa đọc được toàn văn và tóm tắt).', { khongThut: true });
+K.p('Viện Nghiên cứu Điện tử, Tin học, Tự động hoá. (2011). *Xây dựng hệ thống quản lý xe buýt trên địa bàn thành phố Hà Nội ứng dụng công nghệ GPS và GIS* [Báo cáo đề tài nghiên cứu khoa học cấp Bộ Công Thương] (thiếu tên chủ nhiệm đề tài và nơi lưu trữ; thông tin từ trang thứ cấp).', { khongThut: true });
 };
